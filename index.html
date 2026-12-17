@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Random Quote Machine</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sticker lol" aria-hidden="true">LOL!</div>
+  <div class="sticker haha" aria-hidden="true">HA-HA!</div>
+
+  <main class="card">
+    <span class="pill">
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26" fill="#FEFEFA" stroke="#141413" stroke-width="5"/><path d="M19 38h26c0 8-5.5 13-13 13s-13-5-13-13z" fill="#DF568D" stroke="#141413" stroke-width="4" stroke-linejoin="round"/><path d="M20 28l7-3-7-3M44 28l-7-3 7-3" fill="none" stroke="#141413" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Quote API
+    </span>
+    <h1>Random Quote Machine</h1>
+    <p class="sub">Fresh quotes from API!</p>
+
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-mode="random">Random</button>
+      <button class="tab" data-mode="short">Short</button>
+    </div>
+
+    <section class="bubble" aria-live="polite">
+      <span class="tag setup">Quote</span>
+      <p id="quote-text">Loading...</p>
+      <hr>
+      <span class="tag punch">Author</span>
+      <p id="quote-author">—</p>
+    </section>
+
+    <p id="error" class="error" role="alert"></p>
+
+    <div class="actions">
+      <button id="btn" class="btn pink">Tell me another!</button>
+      <button id="copy" class="btn blue">Copy quote</button>
+      <p class="laughs">Quote API • Saved <span id="laughs">#0</span></p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
